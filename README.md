@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi everyone, I'm Nigeria668
 
-<!--
-**Nigeria668/Nigeria668** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security engineer. Probably debugging something.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ⚡ I name my servers after Greek gods.
+- Enjoys chess and kernel hacking
+- Always up for a good book recommendation
+- CSS
+- type systems
+- web performance
+- JavaScript, C, C++ & Python, Python & PyTorch, JavaScript & React, Kotlin & Android
+- 🌱 Learning Swedish and Italian
+- 🔭 Currently building a browser extension
+- 📍 Based in Minneapolis USA
+- 💬 Ask me about type systems
